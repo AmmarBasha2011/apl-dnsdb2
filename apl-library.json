@@ -1,0 +1,20 @@
+{
+  "name": "dnsdb2",
+  "package": "dnsdb2",
+  "version": "1.0.0",
+  "title": "مكتبة dnsdb2 — مكتبة dnsdb2 للغة APL للغة APL",
+  "description": "مكتبة dnsdb2 للغة APL. كلمات عربية للغة APL تلف حزمة dnsdb2.",
+  "entry": "dnsdb2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dnsdb2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dnsdb2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dnsdb2"
+}
