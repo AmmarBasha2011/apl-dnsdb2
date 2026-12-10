@@ -3,7 +3,7 @@
  "package": "dnsdb2",
  "version": "1.0.0",
  "title": "مكتبة dnsdb2 للغة APL",
- "description": "مكتبة dnsdb2 للغة APL. كلمات عربية للغة APL تلف حزمة dnsdb2.",
+ "description": "الاستعلام من DNSDB بأسماء عربية: العميل والبحث المرن.",
  "entry": "dnsdb2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
