@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة dnsdb2 للغة APL
 
 مكتبة dnsdb2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dnsdb2`.
